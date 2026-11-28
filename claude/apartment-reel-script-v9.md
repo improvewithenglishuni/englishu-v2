@@ -93,3 +93,9 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
   to below the year labels). It is built from the outro strip itself: its real torn top and bottom edges
   (`public/brand/torn_strip_top.png`, `torn_strip_bottom.png`, cut from `torn_strip.png`) with plain paper (#F4F4F4,
   the strip's own colour) between, so the texture is not stretched. Same tear-on animation. Text centred on the page.
+
+## Mock-up v16 (Sharon, Nov 29)
+- Chart title moved lower (top at y 205) and centred on the full frame width.
+- All sound effects removed, including the room tone. The only sound left is the brand end card's own sound
+  (part of the fixed card). Sound design will be redone with Sharon's voiceover in the final build.
+- The price tag that slaps onto the page leaves sooner (1.3 s after the cut instead of 2.1 s) and faster (0.23 s).
