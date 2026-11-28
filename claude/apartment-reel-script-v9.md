@@ -75,3 +75,12 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - Total 33.4 s (story 29.2 s + end card 4.2 s).
 - Spoken lines now: 1. hook question; 2. Apartment prices in Israel have become exorbitant.; 3. Watch the disparity
   between prices and salaries.; 4. ואז המחירים זינקו.; 5. התשובה: יותר מארבע עשרה שנות משכורת. (the tag-a-friend line is dropped)
+
+## Mock-up v14 (Sharon, Nov 29)
+- DISPARITY gets a yellow highlighter swipe about 0.5 s after it appears.
+- Chart title back to the v12 look (one ink colour, handwriting font), wrapped as "Apartment Prices / vs. Salaries";
+  the hand-drawn underline is removed; the small line "Israel · growth since 1995 · CBS data" stays.
+- The dashed horizontal gridlines at +100/+200/+300% are removed.
+- The notebook grid is much fainter (#F0F1F3, 1 px lines).
+- Text centred on both torn strips (the hook question and the 14.3 answer), horizontally on the frame and vertically
+  on the paper band of the strip image (rows 16-128 of 148).
