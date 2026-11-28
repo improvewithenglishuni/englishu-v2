@@ -108,3 +108,10 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - The whole chart moved 20 px to the right (axes, lines, y values and caption, year labels, bars, DISPARITY).
 - To keep the tip labels inside the right safe zone (they already reached x 977 in v17), they are a little smaller
   (number 42 px, name 32 px) and sit closer to the gap bar; they now end at x 950.
+
+## Mock-up v19 (Sharon, Nov 29)
+- "vs." in the title is regular weight (the rest of the title stays bold).
+- Tip labels back to full size (number 52 px, name 38 px), as in v17; the chart keeps the 20 px shift to the right.
+  The plot itself never changed size (550 × 800 px); only the labels had been reduced in v18.
+- Open: with full-size labels and the shift, the labels end at x ≈ 997, about 47 px inside the right-hand area where
+  Instagram shows its buttons (the safe zone ends at x 950; v17 reached 977).
