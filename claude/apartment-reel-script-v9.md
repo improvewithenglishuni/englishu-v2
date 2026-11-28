@@ -60,3 +60,18 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - Axis check: x-axis year labels (every 5 years, shown as reached and kept 95 px apart as the axis stretches) and
   tick marks; a y-axis caption "% growth since 1995". The y values (0% to +300% in steps of 50), the tip labels
   (+X% since 1995) and the year slider all describe the same thing: growth since 1995, CBS data, annual averages.
+
+## Mock-up v13 (Sharon, Nov 29)
+- y-axis caption "% growth / since 1995" moved to the left of the axis, above the values.
+- Crossover: the ink burst around the dot is removed (rings and flash stay); the callout is white with black text.
+- Title redesigned: "Apartment Prices" in the red of its line, a small grey "vs.", "Salaries" in the blue of its line
+  (the title doubles as the legend), a hand-drawn underline, and a smaller "Israel · 1995–2025 · CBS data".
+- Sound: no thump when DISPARITY appears and no hit at the 2021-2022 break-away (the animations stay). Remaining
+  effects: tag thud and tick, page slap, tag whoosh, crossover thud, answer thump, room tone, end-card sound.
+- The tag-a-friend note is removed (and its sound and dimming).
+- The answer is a big centred banner on the same torn paper as the hook, torn on the same way at 2025 (25.2 s):
+  "14.3 שנות משכורת" (104 px, highlighted) / "לדירה ממוצעת (למ״ס, 2025)".
+- The Hebrew gloss "פער" appears in crimson under DISPARITY for the last 2.7 s of the chart.
+- Total 33.4 s (story 29.2 s + end card 4.2 s).
+- Spoken lines now: 1. hook question; 2. Apartment prices in Israel have become exorbitant.; 3. Watch the disparity
+  between prices and salaries.; 4. ואז המחירים זינקו.; 5. התשובה: יותר מארבע עשרה שנות משכורת. (the tag-a-friend line is dropped)
