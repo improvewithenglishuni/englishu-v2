@@ -47,3 +47,16 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - Suggested spoken line at that moment: "התשובה: יותר מארבע עשרה שנות משכורת." (to record with the others).
 - DISPARITY label back to its v9 look (white paper, dark ink border and text, dark pointer).
 - The crimson gap bar now looks and moves like the green one: hatched, dashed outline, steady width (no pulsing).
+
+## Mock-up v12 (Sharon, Nov 29)
+- Crimson gap bar fixed: its stripe pattern had been defined inside the price tag's SVG, which is not on screen during
+  the chart, so it rendered empty. Both bars (green while salaries lead, crimson once prices lead) are now filled,
+  20 px wide, with diagonal stripes that slide continuously, and the same dashed outline.
+- Crossover moment (early 2012, 11.9 s): when the price line passes the salary line, three rings pulse out of the
+  crossing point with a burst of ink strokes, a short white flash, a stamp thud, and a crimson callout
+  "מחיר הדירה עוקף את השכר / 2012" for about 2 s. The bar switches from green to crimson at the same moment.
+  Data check: price index 201.6 vs wage index 201.8 in 2012 (1995 = 100), 219.9 vs 206.8 in 2013; the lines meet in
+  the first weeks of 2012 on the annual-average interpolation.
+- Axis check: x-axis year labels (every 5 years, shown as reached and kept 95 px apart as the axis stretches) and
+  tick marks; a y-axis caption "% growth since 1995". The y values (0% to +300% in steps of 50), the tip labels
+  (+X% since 1995) and the year slider all describe the same thing: growth since 1995, CBS data, annual averages.
