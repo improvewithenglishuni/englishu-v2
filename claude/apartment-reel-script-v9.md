@@ -103,3 +103,8 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 ## Mock-up v17 (Sharon, Nov 29)
 - The 14.3-years page moved down: it now starts at y 1130 (was 985) and is a little shorter (430 px), so the chart
   shows down to about +150% above it. The text stays centred on the page and above the safe-area line (y 1480).
+
+## Mock-up v18 (Sharon, Nov 29)
+- The whole chart moved 20 px to the right (axes, lines, y values and caption, year labels, bars, DISPARITY).
+- To keep the tip labels inside the right safe zone (they already reached x 977 in v17), they are a little smaller
+  (number 42 px, name 32 px) and sit closer to the gap bar; they now end at x 950.
