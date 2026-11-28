@@ -84,3 +84,12 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - The notebook grid is much fainter (#F0F1F3, 1 px lines).
 - Text centred on both torn strips (the hook question and the 14.3 answer), horizontally on the frame and vertically
   on the paper band of the strip image (rows 16-128 of 148).
+
+## Mock-up v15 (Sharon, Nov 29)
+- Title: "Apartment Prices / vs. Salaries in Israel"; the small grey line under it is removed.
+- The gloss פער under DISPARITY is black.
+- No sound when the answer page tears on.
+- The answer page is much thicker (about 520 px) and covers the bottom of the chart (from just below the +212% label
+  to below the year labels). It is built from the outro strip itself: its real torn top and bottom edges
+  (`public/brand/torn_strip_top.png`, `torn_strip_bottom.png`, cut from `torn_strip.png`) with plain paper (#F4F4F4,
+  the strip's own colour) between, so the texture is not stretched. Same tear-on animation. Text centred on the page.
