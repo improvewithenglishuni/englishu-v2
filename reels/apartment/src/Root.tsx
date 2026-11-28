@@ -16,9 +16,11 @@ import {ApartmentMockupV13, TOTAL_V13} from './ReelV13';
 import {ApartmentMockupV14, TOTAL_V14} from './ReelV14';
 import {ApartmentMockupV15, TOTAL_V15} from './ReelV15';
 import {ApartmentMockupV16, TOTAL_V16} from './ReelV16';
+import {ApartmentMockupV17, TOTAL_V17} from './ReelV17';
 
 export const Root: React.FC = () => (
   <>
+    <Composition id="ApartmentMockupV17" component={ApartmentMockupV17} durationInFrames={TOTAL_V17} fps={30} width={1080} height={1920} />
     <Composition id="ApartmentMockupV16" component={ApartmentMockupV16} durationInFrames={TOTAL_V16} fps={30} width={1080} height={1920} />
     <Composition id="ApartmentMockupV15" component={ApartmentMockupV15} durationInFrames={TOTAL_V15} fps={30} width={1080} height={1920} />
     <Composition id="ApartmentMockupV14" component={ApartmentMockupV14} durationInFrames={TOTAL_V14} fps={30} width={1080} height={1920} />

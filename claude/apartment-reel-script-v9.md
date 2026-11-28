@@ -99,3 +99,7 @@ Based on v8 (v6 chart + v7 first frame). Changes from Sharon's Nov 28 notes:
 - All sound effects removed, including the room tone. The only sound left is the brand end card's own sound
   (part of the fixed card). Sound design will be redone with Sharon's voiceover in the final build.
 - The price tag that slaps onto the page leaves sooner (1.3 s after the cut instead of 2.1 s) and faster (0.23 s).
+
+## Mock-up v17 (Sharon, Nov 29)
+- The 14.3-years page moved down: it now starts at y 1130 (was 985) and is a little shorter (430 px), so the chart
+  shows down to about +150% above it. The text stays centred on the page and above the safe-area line (y 1480).
